@@ -599,28 +599,30 @@ body[data-theme="dark"] .edit-btn {
 
 /* Mobile screens */
 @media (max-width: 600px) {
+@media (max-width: 600px) {
 
     body {
         flex-direction: column;
+        width: 100%;
     }
 
     .sidebar {
-    width: 100%;
-    height: auto;
-    min-height: 0;
-    position: relative;
-    top: auto;
-    align-self: stretch;
-    padding: 12px;
-}
-
-.sidebar-user {
-    margin-top: 12px;
-}
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        position: relative;
+        top: auto;
+        align-self: stretch;
+        padding: 12px;
+    }
 
     .logo {
         margin-bottom: 10px;
         padding-bottom: 10px;
+    }
+
+    .sidebar-user {
+        margin-top: 12px;
     }
 
     .sidebar nav {
@@ -637,21 +639,13 @@ body[data-theme="dark"] .edit-btn {
 
     .content {
         width: 100%;
+        min-width: 0;
         padding: 20px 15px;
     }
 
-    .two-col {
-        grid-template-columns: 1fr;
-    }
-
-    .upcoming-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .stats {
-        grid-template-columns: 1fr;
-    }
-
+    .two-col,
+    .upcoming-grid,
+    .stats,
     .courses-grid {
         grid-template-columns: 1fr;
     }
@@ -664,4 +658,21 @@ body[data-theme="dark"] .edit-btn {
     .form-row {
         flex-direction: column;
     }
+
+    .activity {
+        grid-template-columns: 1fr;
+    }
+
+    .assignment-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .assignment-meta {
+        width: 100%;
+        border-left: none;
+        padding-left: 0;
+        flex-wrap: wrap;
+    }
+}
 }
