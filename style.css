@@ -675,4 +675,70 @@ body[data-theme="dark"] .edit-btn {
         flex-wrap: wrap;
     }
 }
+  
 }
+/* ===== MOBILE OVERFLOW FIXES ===== */
+
+@media (max-width: 600px) {
+
+    html, body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .content {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* Dashboard recent activity */
+    .activity {
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+        gap: 18px;
+    }
+
+    .activity li {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    /* Assignments */
+    .assignments-list {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .assignment-card {
+        width: 100%;
+        min-width: 0;
+        flex-wrap: wrap;
+        align-items: flex-start;
+    }
+
+    .assignment-info {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .assignment-meta {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        border-left: none;
+        padding-left: 0;
+        align-self: auto;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .due, .badge {
+        max-width: 100%;
+        flex-wrap: wrap;
+        white-space: normal;
+    }
+}
+
