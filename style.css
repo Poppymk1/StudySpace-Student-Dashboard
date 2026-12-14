@@ -605,9 +605,18 @@ body[data-theme="dark"] .edit-btn {
     }
 
     .sidebar {
-        width: 100%;
-        padding: 12px;
-    }
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    position: relative;
+    top: auto;
+    align-self: stretch;
+    padding: 12px;
+}
+
+.sidebar-user {
+    margin-top: 12px;
+}
 
     .logo {
         margin-bottom: 10px;
