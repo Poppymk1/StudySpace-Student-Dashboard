@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudySpace - Settings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="logo">
+      <i data-lucide="book-open"></i>
+      <h2>STUDYSPACE</h2>
+    </div>
+    <nav>
+      <a href="index.html"><i data-lucide="house"></i> Dashboard</a>
+      <a href="courses.html"><i data-lucide="book-open"></i> My Courses</a>
+      <a href="assignments.html"><i data-lucide="clipboard-list"></i> Assignments</a>
+      <a href="settings.html"><i data-lucide="settings"></i> Settings</a>
+    </nav>
+    <div class="sidebar-user">
+      <span class="user-avatar">J</span>
+      <span>Student</span>
+    </div>
+  </aside>
+
+  <main class="content">
+    <h1>Settings</h1>
+    <p>Manage your Personal Preferences.</p>
+
+    <section class="panel profile-panel">
+      <div class="avatar-wrap">
+        <div class="avatar-wrap">
+    <div class="avatar">
+    <img id="profile-image" src="" alt=""> 
+        <i data-lucide="user" id="default-avatar"></i>
+    </div>
+
+    <input type="file" id="photo-input" accept="image/*" hidden>
+
+    <button class="edit-btn" id="edit-photo" aria-label="Edit photo">
+        <i data-lucide="square-pen"></i>
+    </button>
+</div>
+      </div>
+      <div class="profile-divider"></div>
+      
+      <div class="profile-info">
+        <h3><i data-lucide="user"></i> Profile</h3>
+        <p class="label">Name</p>
+        <p class="value">Jane Doe</p>
+        <p class="label">Email</p>
+        <p class="value">janedoe@example.com</p>
+      </div>
+    </section>
+
+    <section class="panel settings-panel">
+      <h3><i data-lucide="settings"></i> Settings</h3>
+      <div class="setting-row">
+        <span class="setting-label"><i data-lucide="moon"></i> Theme</span>
+        <button class="theme-btn" data-theme="light"><i data-lucide="sun"></i> Light</button>
+        <button class="theme-btn" data-theme="dark"><i data-lucide="moon"></i> Dark</button>
+      </div>
+      <hr>
+      <div class="setting-row">
+        <span class="setting-label"><i data-lucide="bell"></i> Notifications</span>
+        <label class="check"><input type="checkbox" id="email-notif"> Email Notifications</label>
+        <label class="check"><input type="checkbox" id="reminders"> Assignment reminders</label>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

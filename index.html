@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudySpace - Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="logo">
+      <i data-lucide="book-open"></i>
+      <h2>STUDYSPACE</h2>
+    </div>
+    <nav>
+      <a href="index.html"><i data-lucide="house"></i> Dashboard</a>
+      <a href="courses.html"><i data-lucide="book-open"></i> My Courses</a>
+      <a href="assignments.html"><i data-lucide="clipboard-list"></i> Assignments</a>
+      <a href="settings.html"><i data-lucide="settings"></i> Settings</a>
+    </nav>
+    <div class="sidebar-user">
+      <span class="user-avatar">J</span>
+      <span>Student</span>
+    </div>
+  </aside>
+
+  <main class="content">
+    <h1 class="greeting">GOOD MORNING!</h1>
+    <p class="dash-sub">Here's what's happening with your studies today.</p>
+
+    <div class="two-col">
+      <section class="panel">
+        <h3>Today's Schedule</h3>
+        <ul id="schedule"></ul>
+      </section>
+      <section class="panel">
+        <h3 class="center">Upcoming Tasks</h3>
+        <ul id="upcoming" class="upcoming-grid"></ul>
+      </section>
+    </div>
+
+    <h3 class="section-title">Quick Overview</h3>
+    <div class="stats">
+      <div class="stat"><span>My courses</span><strong id="stat-courses">00</strong></div>
+      <div class="stat"><span>My Assignments</span><strong id="stat-assignments">00</strong></div>
+      <div class="stat"><span>Completed Tasks</span><strong id="stat-completed">00</strong></div>
+    </div>
+
+    <h3 class="section-title">Recent Activity</h3>
+    <ul id="activity" class="activity"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
