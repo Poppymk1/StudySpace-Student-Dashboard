@@ -741,4 +741,71 @@ body[data-theme="dark"] .edit-btn {
         white-space: normal;
     }
 }
+/* ===== FINAL MOBILE FIXES ===== */
 
+@media (max-width: 600px) {
+
+    html, body {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    .content {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    /* Dashboard recent activity */
+    .activity {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+        gap: 20px;
+    }
+
+    .activity li {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    /* Assignment cards */
+    .assignments-list {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .assignment-card {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .assignment-info {
+        flex: 1;
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .assignment-meta {
+        width: 100%;
+        max-width: 100%;
+        flex: 1 1 100%;
+        min-width: 0;
+        border-left: none;
+        padding-left: 0;
+        align-self: auto;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .due,
+    .badge {
+        max-width: 100%;
+        white-space: normal;
+        flex-wrap: wrap;
+    }
+}
